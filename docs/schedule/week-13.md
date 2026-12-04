@@ -4,6 +4,13 @@
 
 What kind of music do you like?
 
+## Important news about Jupyter Hub
+**UPDATE from the admins:** "We don't delete the home drive files of anyone so students are 
+welcome to keep using the hub as long as they have a University of Maine college account." 
+
+So your files and notebooks are safe, but it's probably still a good practice not
+to rely on this assuming you will graduate from UMaine at some point.
+
 ## Paper Discussion
 This week Leonardo will be leading the discussion of Di Girolamo et al 2025 [Key 
 Abiotic and Biotic Variables Influencing Lake Plankton Communities Across Canada](
